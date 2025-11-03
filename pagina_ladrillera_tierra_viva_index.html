@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ladrillera Tierra Viva</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fffaf5;
+      color: #333;
+    }
+    header {
+      background-color: #c3643a;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    section {
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .galeria, .imagenes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+    }
+    .galeria img, .imagenes img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: #fff;
+      border: 2px solid #c3643a;
+      border-radius: 15px;
+      padding: 1.5rem;
+    }
+    .card h3 {
+      color: #c3643a;
+    }
+    .card .colores {
+      display: flex;
+      gap: 10px;
+      margin: 10px 0;
+    }
+    .color-box {
+      width: 30px;
+      height: 30px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .calculadora {
+      background: #fff;
+      border: 2px solid #c3643a;
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+    .calculadora h3 {
+      color: #c3643a;
+    }
+    .calculadora input {
+      width: 80%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .calculadora button {
+      background-color: #c3643a;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .calculadora button:hover {
+      background-color: #a54f2e;
+    }
+    footer {
+      background-color: #c3643a;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+    }
+    .contacto {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .botones-contacto {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+    }
+    .botones-contacto a {
+      background-color: white;
+      color: #c3643a;
+      text-decoration: none;
+      padding: 10px 15px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .botones-contacto a:hover {
+      background-color: #f5d3be;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ladrillera Tierra Viva</h1>
+    <p>El paisaje también hace parte del espacio</p>
+  </header>
+
+  <section id="galeria">
+    <h2 style="color:#c3643a; text-align:center;">Galería de Calados</h2>
+    <div class="galeria">
+      <img src="/mnt/data/Calado media Luna.png" alt="Calado Media Luna">
+      <img src="/mnt/data/Calado luna llena.png" alt="Calado Luna Llena">
+    </div>
+  </section>
+
+  <section id="imagenes">
+    <h2 style="color:#c3643a; text-align:center;">Imágenes</h2>
+    <div class="imagenes">
+      <img src="/mnt/data/Imagen de WhatsApp 2025-11-03 a las 16.36.23_1d3a7092.jpg" alt="Imagen 1">
+      <img src="/mnt/data/Imagen de WhatsApp 2025-11-03 a las 16.36.37_3123b972.jpg" alt="Imagen 2">
+    </div>
+  </section>
+
+  <section id="info">
+    <h2 style="color:#c3643a; text-align:center;">Información de Productos</h2>
+    <div class="info">
+      <div class="card">
+        <h3>Calado Luna Llena</h3>
+        <p><strong>Tipo:</strong> Calado prensado</p>
+        <p><strong>Referencia:</strong> CL23.1</p>
+        <p><strong>Dimensiones:</strong> 10x10x6 cm</p>
+        <p><strong>Rendimiento:</strong> 84 un/m²</p>
+        <p><strong>Peso:</strong> 1.10 kg/un</p>
+        <p><strong>Colores disponibles:</strong></p>
+        <div class="colores">
+          <div class="color-box" style="background-color:#d5ab63;"></div>
+          <div class="color-box" style="background-color:#c3643a;"></div>
+          <div class="color-box" style="background-color:#fefff6;"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Calado Media Luna</h3>
+        <p><strong>Tipo:</strong> Calado prensado</p>
+        <p><strong>Referencia:</strong> CL23.2</p>
+        <p><strong>Dimensiones:</strong> 10x10x6 cm</p>
+        <p><strong>Rendimiento:</strong> 84 un/m²</p>
+        <p><strong>Peso:</strong> 1.80 kg/un</p>
+        <p><strong>Colores disponibles:</strong></p>
+        <div class="colores">
+          <div class="color-box" style="background-color:#d5ab63;"></div>
+          <div class="color-box" style="background-color:#c3643a;"></div>
+          <div class="color-box" style="background-color:#fefff6;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calculadora" class="calculadora">
+    <h3>Calculadora de Calados por Área</h3>
+    <p>Ingresa el área del muro (en m²) para calcular cuántos calados necesitas:</p>
+    <input type="number" id="area" placeholder="Área en m²" />
+    <button onclick="calcularCalados()">Calcular</button>
+    <p id="resultado"></p>
+  </section>
+
+  <footer>
+    <div class="contacto">
+      <p>📞 3145392228 - 3166965035</p>
+      <p>📍 Cra 43a # 25 e - 17, Barrio Villa del Sur, Cali, Colombia</p>
+      <p>📸 @LadrilleraTierra_Viva</p>
+      <img src="/mnt/data/c31e7527-ac43-4e8e-8d3a-71437df54324.png" alt="Iconos de contacto" width="180" />
+      <div class="botones-contacto">
+        <a href="https://wa.me/573145392228" target="_blank">💬 WhatsApp</a>
+        <a href="https://www.instagram.com/ladrilleratierraviva" target="_blank">📷 Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function calcularCalados() {
+      const area = parseFloat(document.getElementById('area').value);
+      if (!area || area <= 0) {
+        document.getElementById('resultado').innerText = 'Por favor ingresa un valor de área válido.';
+        return;
+      }
+      const rendimiento = 84;
+      const totalCalados = area * rendimiento;
+      document.getElementById('resultado').innerText = `Necesitarás aproximadamente ${totalCalados.toFixed(0)} calados para cubrir ${area} m².`;
+    }
+  </script>
+</body>
+</html>
